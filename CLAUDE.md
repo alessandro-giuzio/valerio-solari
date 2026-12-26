@@ -2,7 +2,7 @@
 
 ## Stack
 
-Astro 7 + Tailwind v4 + TypeScript (strict), static build. Site language: Italian. No deploy host configured yet.
+Astro 7 + Tailwind v4 + TypeScript (strict), static build. Site language: Italian. Deployed on Netlify (build settings in netlify.toml); a push to main ships.
 Dev server and Astro doc links: see AGENTS.md.
 
 ## Where things live

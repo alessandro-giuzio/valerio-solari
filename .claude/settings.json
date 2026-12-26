@@ -9,7 +9,9 @@
       "Bash(git commit *)"
     ],
     "ask": [
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(netlify deploy *)",
+      "Bash(npx netlify deploy *)"
     ],
     "deny": [
       "Read(./.env)",
