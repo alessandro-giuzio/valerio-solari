@@ -1,0 +1,10 @@
+# secrets: never read
+.env
+.env.*
+.claude/
+
+# generated
+dist/
+.astro/
+node_modules/
+package-lock.json
