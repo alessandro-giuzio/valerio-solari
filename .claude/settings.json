@@ -4,6 +4,7 @@
     "allow": [
       "Bash(./check.sh)",
       "Bash(npx astro check)",
+      "Bash(npx prettier *)",
       "Bash(npm run build)",
       "Bash(git commit *)"
     ],
