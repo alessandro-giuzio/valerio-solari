@@ -3,6 +3,7 @@
   "permissions": {
     "allow": [
       "Bash(./check.sh)",
+      "Bash(npx astro check)",
       "Bash(npm run build)",
       "Bash(git commit *)"
     ],
